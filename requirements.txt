@@ -1,0 +1,7 @@
+dash
+plotly
+geopandas
+pandas
+openpyxl
+gunicorn
+gdown
